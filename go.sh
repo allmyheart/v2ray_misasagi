@@ -20,4 +20,4 @@ echo "1
 
 
 
-" | bash <(curl -s -L https://github.com/allmyheart/v2ray_misasagi/blob/main/install.sh)
+" | bash <(curl -s -L https://raw.githubusercontent.com/allmyheart/v2ray_misasagi/refs/heads/main/install.sh)
